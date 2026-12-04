@@ -54,7 +54,7 @@ My daily Python practice, exercises, and projects.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://ghstats.dev/api/card?username=onkar0061)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=onkar0061&theme=tokyonight)
 
 
 ## 📊 GitHub Profile
