@@ -83,7 +83,8 @@ My daily Python practice, exercises, and projects.
 
 ## 📈 Contribution Activity
 
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=onkar0061&theme=tokyo-night)
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=onkar0061&theme=tokyo-night)
+
 
 ---
 
