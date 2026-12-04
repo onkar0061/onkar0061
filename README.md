@@ -81,6 +81,10 @@ My daily Python practice, exercises, and projects.
 ![Profile Views](https://komarev.com/ghpvc/?username=onkar0061&color=blue&style=for-the-badge)
 
 
+## 📈 Contribution Activity
+
+![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=onkar0061&theme=tokyo-night)
+
 ---
 
 ⭐ Thanks for visiting my profile!
