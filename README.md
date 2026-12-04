@@ -51,6 +51,12 @@ My daily Python practice, exercises, and projects.
 
 [View Repository](https://github.com/onkar0061/90-days-of-python)
 
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://ghstats.dev/api/card?username=onkar0061)
+
+
 ## 📊 GitHub Profile
 
 [![GitHub](https://img.shields.io/badge/GitHub-onkar0061-black?style=for-the-badge&logo=github)](https://github.com/onkar0061)
