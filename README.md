@@ -75,6 +75,12 @@ My daily Python practice, exercises, and projects.
 
 [![GitHub](https://img.shields.io/badge/GitHub-onkar0061-black?style=for-the-badge&logo=github)](https://github.com/onkar0061)
 
+
+## 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=onkar0061&color=blue&style=for-the-badge)
+
+
 ---
 
 ⭐ Thanks for visiting my profile!
